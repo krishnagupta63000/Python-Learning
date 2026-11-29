@@ -762,11 +762,21 @@
 #         break
 
 
-def count_vowels(s):
-    count = 0
-    for i in s:
-        if i in "aeiou":
-            count += 1
-    return count
-s = input().lower()
-print("Vowels:", count_vowels(s))
+# def count_vowels(s):
+#     count = 0
+#     for i in s:
+#         if i in "aeiou":
+#             count += 1
+#     return count
+# s = input().lower()
+# print("Vowels:", count_vowels(s))
+
+
+word = input()
+count = {}
+for letter in word:
+    if letter not in count:
+        count[letter] = 0
+    count[letter] += 1
+print(count)
+print(type(count))
