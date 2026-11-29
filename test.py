@@ -717,13 +717,24 @@
 #         n -= 1
 #     print()
 
-n = 5
-for i in range (5):
-    for j in range(i+1):
-        print(n , end = " ") 
-        j += 1
-    print()
+# n = 5
+# for i in range (5):
+#     for j in range(i+1):
+#         print(n , end = " ") 
+#         j += 1
+#     print()
 
 
-for i in range (5):
-    for j 
+def greatest(a, b, c):
+    if (a>b):
+        if (a>c):
+            print(f'A is Greatest')
+        else:
+            print(f'C is Greatest')
+
+    else:
+        if (b>c):
+            print("B is Greatest")
+        else:
+            print("C is Greatest")
+greatest(10, 21, 30)
