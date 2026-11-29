@@ -725,16 +725,23 @@
 #     print()
 
 
-def greatest(a, b, c):
-    if (a>b):
-        if (a>c):
-            print(f'A is Greatest')
-        else:
-            print(f'C is Greatest')
+# def greatest(a, b, c):
+#     if (a>b):
+#         if (a>c):
+#             print(f'A is Greatest')
+#         else:
+#             print(f'C is Greatest')
 
-    else:
-        if (b>c):
-            print("B is Greatest")
-        else:
-            print("C is Greatest")
-greatest(10, 21, 30)
+#     else:
+#         if (b>c):
+#             print("B is Greatest")
+#         else:
+#             print("C is Greatest")
+# greatest(10, 21, 30)
+
+
+def calTofah(c):
+    f = (9/5)*c + 32
+    return f
+c = float(input("Enter temp in Cal: "))
+print(calTofah(c))
