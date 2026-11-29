@@ -740,8 +740,23 @@
 # greatest(10, 21, 30)
 
 
-def calTofah(c):
-    f = (9/5)*c + 32
-    return f
-c = float(input("Enter temp in Cal: "))
-print(calTofah(c))
+# def calTofah(c):
+#     f = (9/5)*c + 32
+#     return f
+# c = float(input("Enter temp in Cal: "))
+# print(calTofah(c))
+
+# Q1, 
+a = list(map(int, input().split()))
+t = tuple(a)
+print("tuple:", t)
+print("Length:", len(t))
+count = 0
+for i in t:
+    if i == 3:
+        count += 1
+print("Count of 3:", count)
+for i in range(len(t)):
+    if t[i] == 3:
+        print("First index of 3:", i)
+        break
