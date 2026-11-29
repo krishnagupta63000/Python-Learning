@@ -747,16 +747,26 @@
 # print(calTofah(c))
 
 # Q1, 
-a = list(map(int, input().split()))
-t = tuple(a)
-print("tuple:", t)
-print("Length:", len(t))
-count = 0
-for i in t:
-    if i == 3:
-        count += 1
-print("Count of 3:", count)
-for i in range(len(t)):
-    if t[i] == 3:
-        print("First index of 3:", i)
-        break
+# a = list(map(int, input().split()))
+# t = tuple(a)
+# print("tuple:", t)
+# print("Length:", len(t))
+# count = 0
+# for i in t:
+#     if i == 3:
+#         count += 1
+# print("Count of 3:", count)
+# for i in range(len(t)):
+#     if t[i] == 3:
+#         print("First index of 3:", i)
+#         break
+
+
+def count_vowels(s):
+    count = 0
+    for i in s:
+        if i in "aeiou":
+            count += 1
+    return count
+s = input().lower()
+print("Vowels:", count_vowels(s))
