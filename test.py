@@ -771,12 +771,19 @@
 # s = input().lower()
 # print("Vowels:", count_vowels(s))
 
+# Q4
+# word = input()
+# count = {}
+# for letter in word:
+#     if letter not in count:
+#         count[letter] = 0
+#     count[letter] += 1
+# print(count)
+# print(type(count))
 
-word = input()
-count = {}
-for letter in word:
-    if letter not in count:
-        count[letter] = 0
-    count[letter] += 1
-print(count)
-print(type(count))
+def SI(p, r, t=1):
+    return (p*r*t)/100
+p = int(input())
+r = int(input())
+print("1 year:", SI(p , r))
+print("3 years: ", SI(p, r, 3))
