@@ -781,9 +781,87 @@
 # print(count)
 # print(type(count))
 
-def SI(p, r, t=1):
-    return (p*r*t)/100
-p = int(input())
-r = int(input())
-print("1 year:", SI(p , r))
-print("3 years: ", SI(p, r, 3))
+# Q5
+# def SI(p, r, t=1):
+#     return (p*r*t)/100
+# p = int(input())
+# r = int(input())
+# print("1 year:", SI(p , r))
+# print("3 years: ", SI(p, r, 3))
+
+# q6
+# def get_grade(marks):
+#     if (marks < 100 and marks >= 80):
+#         return "A"
+#     elif (marks >= 60):
+#         return "B"
+#     elif(marks >= 40):
+#         return "C"
+#     else:
+#         return 'F'
+# grade_count = {}
+# n = int(input())
+# for i in range(n):
+#     s , marks = input("enter name and marks: ").split()
+#     marks = int(marks)
+#     grade = get_grade(marks)
+#     print(f'{s}: {get_grade(marks)}')
+#     if grade not in grade_count:
+#         grade_count[grade] = 0
+#     grade_count[grade] += 1
+# print("Grade Count:")
+# print(grade_count)
+
+
+# s = list(map(int, input().split()))
+# even = []
+# odd = []
+# for i in s:
+#     if (i%2==0):
+#         even.append(i)
+#     else:
+#         odd.append(i)
+# print(even)
+# print(odd)
+
+
+# s = input().split()
+# wickets = 0
+# total = 0
+# boundaries = 0
+# runsPerOver = 0
+# over = []
+# count = 0
+# for i in s:
+#     if (i == "W"):
+#         wickets += 1
+#     else:
+#         i = int(i)
+#         total += i
+#         if (i == 4 or i == 6):
+#             boundaries += 1
+#     count += 1
+#     if count == 6:
+#         over.append(runsPerOver)
+#         runsPerOver = 0
+#         count = 0
+# if count > 0:
+#     over.append(runsPerOver)
+
+# print("Total runs:", total)
+# print("Wickets:", wickets)
+# print("Boundaries:", boundaries)
+# print("Runs per over:", runsPerOver)
+
+
+# s = "JKLU"
+# reversed_text = s[::-1]
+# print(reversed_text)
+
+
+t = list(input().split())
+largest = t[0]
+for i in t:
+    if len(i) > len(largest):
+        largest = i
+print(largest)
