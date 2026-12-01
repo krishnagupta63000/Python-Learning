@@ -859,9 +859,12 @@
 # print(reversed_text)
 
 
-t = list(input().split())
-largest = t[0]
-for i in t:
-    if len(i) > len(largest):
-        largest = i
-print(largest)
+# t = list(input().split())
+# largest = t[0]
+# for i in t:
+#     if len(i) > len(largest):
+#         largest = i
+# print(largest)
+
+
+s = list(input().split())
