@@ -82,7 +82,7 @@ t = list(input().split())
 largest = t[0]
 for i in t:
     if len(t) > len(largest):
-        largesy = t
+        largest = t
 print(largest)
 
 
