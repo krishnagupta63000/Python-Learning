@@ -120,3 +120,4 @@ print(r)
 
 # ques 8, 
 n = input
+
